@@ -2,7 +2,7 @@
 
 `http://files.minecraftforge.net/`
 
-**MCP Version:** 2015-02-08 20:40 908
+**MCP Version:** 9.05
 
 `http://mcp.ocean-labs.de/releases/`
 
