@@ -21,11 +21,9 @@ New Items
 -Cerulean Ingot
 ____________________________________________________________________________________________________________________
 New Mobs
-
+____________________________________________________________________________________________________________________
 New Entities (non-mobs)
-
-
-
+____________________________________________________________________________________________________________________
 New Structures?
 
-Rifts [Randomly generates then disappears after 2 seconds, will start appearing when rift generator is active]
+-Rifts [Randomly generates then disappears after 2 seconds, will start appearing when rift generator is active]
