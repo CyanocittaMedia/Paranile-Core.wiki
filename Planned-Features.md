@@ -27,3 +27,5 @@ Structures
 -Rifts [Randomly generates then disappears after 2 seconds, will start appearing when rift generator is active]
 ____________________________________________________________________________________________________________________
 Dimensions
+
+Scorched World
