@@ -1,12 +1,31 @@
 New Blocks
--Crafting module
+
+-Crafting Module [Used for crafting technical items]
+
 -Paranile
--Portal generator
--Cerulean Core [Spreads slowly when in contact with metals and energy]
+
+-Rift Generator [Generates rifts at random locations
+
+-Portal Generator [Forces rift generators to generate rift at it's location when active and allows them to be entered]
+
+-Cerulean Steel [Spreads slowly when in contact with metals and energy]
+
+-Cerulean Core Block [Used as energy sources]
+
+-Rift block (un-obtainable) [Rift structure]
+
 New Crafting Recipes
 
 New Items
 
+Cerulean Ingot
+
 New Mobs
 
+New Entities (non-mobs)
+
+
+
 New Structures?
+
+Rifts [Randomly generates then disappears after 2 seconds, will start appearing when rift generator is active]
