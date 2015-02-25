@@ -8,15 +8,15 @@ Blocks
 
 -Cerulean Steel [Spreads slowly when in contact with metals and energy]
 
--Cerulean Core Block [Used as energy sources]
-
 -Rift block (un-obtainable) [Rift structure]
 ____________________________________________________________________________________________________________________
 Crafting Recipes
 ____________________________________________________________________________________________________________________
 Items
 
--Cerulean Ingot
+-Cerulean Ingot [Crafting item]
+
+-Cerulean Core [Energy source]
 ____________________________________________________________________________________________________________________
 Mobs
 ____________________________________________________________________________________________________________________
