@@ -1,3 +1,4 @@
-Welcome to the Paranile-Core wiki!
+### Welcome to the Paranile-Core Wiki!!!
 
-[[Planned Features]]
+## [[Details]]
+## [[Planned Features]]
