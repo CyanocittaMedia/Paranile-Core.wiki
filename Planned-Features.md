@@ -2,7 +2,7 @@ Blocks
 
 -Crafting Module [Used for crafting technical items]
 
--Rift Generator [Generates rifts at random locations
+-Rift Generator [Generates rifts at random locations]
 
 -Portal Generator [Forces rift generators to generate rift at it's location when active and allows them to be entered]
 
