@@ -1,8 +1,6 @@
-New Blocks
+Blocks
 
 -Crafting Module [Used for crafting technical items]
-
--Paranile
 
 -Rift Generator [Generates rifts at random locations
 
@@ -14,16 +12,18 @@ New Blocks
 
 -Rift block (un-obtainable) [Rift structure]
 ____________________________________________________________________________________________________________________
-New Crafting Recipes
+Crafting Recipes
 ____________________________________________________________________________________________________________________
-New Items
+Items
 
 -Cerulean Ingot
 ____________________________________________________________________________________________________________________
-New Mobs
+Mobs
 ____________________________________________________________________________________________________________________
-New Entities (non-mobs)
+Entities (non-mobs)
 ____________________________________________________________________________________________________________________
-New Structures?
+Structures
 
 -Rifts [Randomly generates then disappears after 2 seconds, will start appearing when rift generator is active]
+____________________________________________________________________________________________________________________
+Dimensions
