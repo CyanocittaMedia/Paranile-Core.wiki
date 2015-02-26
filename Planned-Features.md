@@ -16,11 +16,11 @@ Crafting Recipes
 ____________________________________________________________________________________________________________________
 Items
 
--Cerulean Charge [Crafting item] (Cerulean steel, cerulean bomb) {Temporary name}
+-Cerulean Charge [Crafting item ] (Cerulean steel, cerulean bomb) {Temporary name}
 
--Cerulean Steel [Crafting item] (Cerulean core, Cerulean armour, Cerulean nullifier...)
+-Cerulean Steel [Crafting item ] (Cerulean core, Cerulean armour, Cerulean nullifier...)
 
--Cerulean Core [Crafting item] (Portal generator)
+-Cerulean Core [Crafting item ] (Portal generator)
 
 -Diamond nullifier (Tool) [Used to "harvest" cerulean charges. Very low durability] {Temporary name}
 
