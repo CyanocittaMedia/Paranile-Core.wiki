@@ -1,3 +1,5 @@
+**Latest Version:** 00.000.0001
+
 **Development Stage:** Indev
 
 **MC Forge Version:** 10.13.2.1291
