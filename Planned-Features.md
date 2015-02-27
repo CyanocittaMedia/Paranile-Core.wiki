@@ -44,11 +44,13 @@ Entities (non-mobs)
 ____________________________________________________________________________________________________________________
 Structures
 
--Rifts [Randomly generates then disappears after 2 seconds, will start appearing when rift generator is active]
+-Rifts [Randomly generates while rift generator is active then disappears after 2 seconds]
 ____________________________________________________________________________________________________________________
 Dimensions
 
 Scorched World
+
+
 ____________________________________________________________________________________________________________________
 Extra info
 
