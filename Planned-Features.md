@@ -16,9 +16,19 @@ Crafting Recipes
 ____________________________________________________________________________________________________________________
 Items
 
--Cerulean Charge [Crafting item] (Cerulean steel, cerulean bomb) {Temporary name}
+-Cerulean Charge [Crafting item] (Cerulean steel, Cerulean bomb) {Temporary name}
 
--Cerulean Steel [Crafting item] (Cerulean core, Cerulean armour, Cerulean nullifier...)
+-Cerulean Steel nugget [Crafting item] (NA)
+
+-Cerulean Steel Ingot [Crafting item] (Cerulean core, Cerulean cord)
+
+-Cerulean Steel Block [Crafting item, building block] (Cerulean Cannon)
+
+-Stabilised Cerulean Steel nugget [Crafting item] (NA)
+
+-Stabilised Cerulean Steel ingot [Crafting item] (Cerulean core, Cerulean cord, Cerulean nullifier)
+
+-Stabilised Cerulean Steel block [Crafting block] (Cerulean Cannon)
 
 -Cerulean Core [Crafting item] (Portal generator)
 
@@ -48,6 +58,6 @@ The 3 states of the cerulean charge are:
 
 -Pure Cerulean Charge: A cerulean charge acts as an energy amplifier.
 
--Metallic Cerulean (Cerulean Steel): When cerulean charges come in contact with metals of any sort, the block becomes a cerulean steel block. A cerulean steal block spreads when in contact with other metal blocks and energy. Cerulean steel blocks act as an amplifier. The energy output is always kenetic.
+-Metallic Cerulean (Cerulean Steel): When cerulean charges come in contact with metals of any sort, the block becomes a cerulean steel block. A cerulean steel block spreads when in contact with other metal blocks and is exposed to energy. Cerulean steel blocks act as an amplifier. Energy output is always kenetic.
 
--Stabilised Cerulean Steel: Cerulean steel blocks have a limited energy capacity. When cerulean steel blocks are not given any way to release it's extra energy, it breaks down into a lighter and more stable material - Stabilised Cerulean Steel. Stabilised Cerulean Steel cannot be used as an energy source, cannot spread and does not react with energy unless energy is applied with a cerulean chord. They can be used as a building material and is used for crafting.
+-Stabilised Cerulean Steel: Cerulean steel blocks have a limited energy capacity. When cerulean steel blocks are given more energy than it is able to hold and is not given anyway to release it, it breaks down into a lighter and more stable material - Stabilised Cerulean Steel. Stabilised Cerulean Steel cannot be used as an energy source, cannot spread and does not react with energy unless energy is applied with a cerulean cord. They can be used as a building material and is used for crafting.
