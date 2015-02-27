@@ -1,3 +1,5 @@
+**Latest Release:** [ParanileCore-1.7.10-00.000.0001.jar](https://github.com/CyanocittaMedia/Paranile-Core/blob/master/releases/ParanileCore-1.7.10-00.000.0001.jar?raw=true)
+
 **Latest Version:** 00.000.0001
 
 **Development Stage:** Indev
