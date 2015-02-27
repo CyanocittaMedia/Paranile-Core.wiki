@@ -11,3 +11,5 @@
 `http://mcp.ocean-labs.de/releases/`
 
 **MC Version:** 1.7.10
+
+**Tutorial Credits:** Wuppy & Minecraft Forge Wiki
