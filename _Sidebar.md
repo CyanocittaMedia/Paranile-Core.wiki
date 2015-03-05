@@ -3,3 +3,4 @@
 ## [[Home]]
 ## [[Details]]
 ## [[Planned Features]]
+## [[Plots]]
