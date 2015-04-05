@@ -3,13 +3,19 @@ Basics
 Blocks
 
 -Iron Furnace [Can make steel for creating the crafting module]
+
 Iron-Iron-Iron
+
 Iron-Furnace-Iron
+
 Iron-Redstone-Iron
 
 -Crafting Module [Used for crafting technical items]
+
 Steel-Iron-Steel
+
 Iron-CraftingTable-Iron
+
 Steel-Redstone-Steel
 
 -Rift Generator [Generates rifts at random locations, runs on coal and diamond/emerald (better) or cerulean charge (permanent)and cerulean steel (permanent)]
@@ -76,8 +82,12 @@ Scorched Wood (Decent fuel for furnaces)
 Items:
 
 Splinters (Crafting item)
+
 -ScorchedWood-
 
 Splinter pile (Decent fuel, Crafting item)
+
 Splinters-Splinters
+
 Splinters-Splinters
+
