@@ -1,6 +1,6 @@
 Basics
 ====================================================================================================================
-Blocks
+Blocks:
 
 -Iron Furnace [Can make steel for creating the crafting module]
 
@@ -90,4 +90,3 @@ Splinter pile (Decent fuel, Crafting item)
 Splinters-Splinters
 
 Splinters-Splinters
-
