@@ -3,19 +3,13 @@ Basics
 Blocks
 
 -Iron Furnace [Can make steel for creating the crafting module]
-
 Iron-Iron-Iron
-
 Iron-Furnace-Iron
-
 Iron-Redstone-Iron
 
 -Crafting Module [Used for crafting technical items]
-
 Steel-Iron-Steel
-
 Iron-CraftingTable-Iron
-
 Steel-Redstone-Steel
 
 -Rift Generator [Generates rifts at random locations, runs on coal and diamond/emerald (better) or cerulean charge (permanent)and cerulean steel (permanent)]
@@ -69,7 +63,7 @@ The 3 states of the cerulean charge are:
 -Metallic Cerulean (Cerulean Steel): When cerulean charges come in contact with metals of any sort, the block becomes a cerulean steel block. A cerulean steel block spreads when in contact with other metal blocks and is exposed to energy. Cerulean steel blocks act as an amplifier. Energy output is always kenetic.
 
 -Stabilised Cerulean Steel: Cerulean steel blocks have a limited energy capacity. When cerulean steel blocks are given more energy than it is able to hold and is not given anyway to release it, it breaks down into a lighter and more stable material - Stabilised Cerulean Steel. Stabilised Cerulean Steel cannot be used as an energy source, cannot spread and does not react with energy unless energy is applied with a cerulean cord. They can be used as a building material and is used for crafting.
-====================================================================================================================
+
 Scorched World
 ====================================================================================================================
 General Info:
@@ -82,11 +76,8 @@ Scorched Wood (Decent fuel for furnaces)
 Items:
 
 Splinters (Crafting item)
-
 -ScorchedWood-
 
 Splinter pile (Decent fuel, Crafting item)
-
 Splinters-Splinters
-
 Splinters-Splinters
