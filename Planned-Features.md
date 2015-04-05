@@ -87,6 +87,6 @@ Splinters (Crafting item)
 
 Splinter pile (Decent fuel, Crafting item)
 
-* Splinters-Splinters
+> Splinters-Splinters
 
 Splinters-Splinters
